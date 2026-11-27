@@ -19,8 +19,15 @@
 # -- End Defaults --
 # -- Begin Cedric Rates --
 
+set debug_mode = FFT_FREQ
+set angle_p_gain = 75
 set angle_feedforward = 0
-set angle_limit = 30
+set angle_limit = 25
+set chirp_amplitude_yaw = 230
+set chirp_frequency_start_deci_hz = 10
+set chirp_frequency_end_deci_hz = 250
+set chirp_time_seconds = 3
+set chirp_repeat = 5
 
 rateprofile 0
 

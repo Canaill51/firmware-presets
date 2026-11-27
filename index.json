@@ -688,7 +688,7 @@
     },
     {
       "fullPath": "presets/4.5/modes/Cedric_Modes.txt",
-      "hash": "4b08e96803c86d1190035f6686044fba7bf9fbddd9a653c72c426c8cd65e1f7a",
+      "hash": "e5b07956729d6df2f6ecf78d867878dadca3ea50af27c26be2473701777cce99",
       "title": "Cedric Modes",
       "firmware_version": [
         "4.3",
@@ -768,7 +768,7 @@
     },
     {
       "fullPath": "presets/4.5/rates/Cedric_Rates.txt",
-      "hash": "f575f7a72686b81394aefab3e6555d2f6a5043346e915d50d7ba2c622d0f1434",
+      "hash": "4f22847c327b4489a8b34d53150239dbd2f6ae559725610209870623cc5367eb",
       "title": "Cedric Rates",
       "firmware_version": [
         "4.3",
