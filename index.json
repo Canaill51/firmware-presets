@@ -135,6 +135,7 @@
   "uniqueValues": {
     "firmware_version": [
       "2025.12",
+      "2026.12",
       "2026.6",
       "4.3",
       "4.4",
@@ -153,6 +154,7 @@
     "author": [
       "Betaflight",
       "Cedric",
+      "Funkolius",
       "sugarK"
     ],
     "keywords": [
@@ -160,6 +162,7 @@
       "actual",
       "adjustments",
       "aux",
+      "basher",
       "basic",
       "blackbox",
       "default",
@@ -168,6 +171,9 @@
       "expert",
       "filter",
       "filters",
+      "freestyle",
+      "Funkolius",
+      "funky",
       "GPS",
       "GPS_Rescue",
       "leds",
@@ -190,7 +196,8 @@
       "sugarK",
       "switch",
       "tune",
-      "upside down"
+      "upside down",
+      "x-frame"
     ]
   },
   "presets": [
@@ -688,14 +695,15 @@
     },
     {
       "fullPath": "presets/4.5/modes/Cedric_Modes.txt",
-      "hash": "e5b07956729d6df2f6ecf78d867878dadca3ea50af27c26be2473701777cce99",
+      "hash": "e5bef656029fdc8dd6a704fb6031a4a67e60477ee96a4fca334311bbd3a66b30",
       "title": "Cedric Modes",
       "firmware_version": [
         "4.3",
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "MODES",
       "status": "EXPERIMENTAL",
@@ -713,14 +721,15 @@
     },
     {
       "fullPath": "presets/4.5/osd/Cedric_OSD.txt",
-      "hash": "53e11206a68a0b441d0e7840ba831cb2857151f6cec57346936545d06d82c6f8",
+      "hash": "6727dfa63de77b6246143a62d5b415bd98ecefa0ec3606f23b6dcc025d84575c",
       "title": "Cedric OSD settings",
       "firmware_version": [
         "4.3",
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "OSD",
       "status": "EXPERIMENTAL",
@@ -768,14 +777,15 @@
     },
     {
       "fullPath": "presets/4.5/rates/Cedric_Rates.txt",
-      "hash": "4f22847c327b4489a8b34d53150239dbd2f6ae559725610209870623cc5367eb",
+      "hash": "a50a920d5d2771f9220455eb8c94b7c9d414c99c3667b8e688c20fe0043c8b42",
       "title": "Cedric Rates",
       "firmware_version": [
         "4.3",
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "RATES",
       "status": "EXPERIMENTAL",
@@ -784,6 +794,26 @@
       ],
       "author": "Cedric",
       "priority": 10000
+    },
+    {
+      "fullPath": "presets/4.5/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "532f78473c0b032c920a3c888dc25a0d7f039957f21dbed8feb6593112634248",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
     },
     {
       "fullPath": "presets/4.5/tune/defaults.txt",
