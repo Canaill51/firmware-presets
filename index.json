@@ -1559,7 +1559,7 @@
     },
     {
       "fullPath": "presets/2025.12/other/reset_gps.txt",
-      "hash": "b2e065b7bbf6eef24d377a596428f2978800214de8c3a5606737c725d559e527",
+      "hash": "0046a2339ac35c3d52bf7a810104f40ef6cd463c1f52c03014871c38733551af",
       "title": "Reset GPS to 2025.12 default settings",
       "firmware_version": [
         "2025.12"
@@ -14118,7 +14118,7 @@
     },
     {
       "fullPath": "presets/4.5/osd/bensonk.txt",
-      "hash": "02af0529b806847b1128711bde753009000a659508ef23613ee7399b29685e98",
+      "hash": "c02c9802186a2741041e22428b01e7ba0933912020c60047a934e71ccf01ddea",
       "title": "bensonk standard OSD config",
       "firmware_version": [
         "4.5"
@@ -14252,7 +14252,7 @@
     },
     {
       "fullPath": "presets/4.5/other/custom_nmea.txt",
-      "hash": "10931aba011ca232171d37cdacdc287d5f261a8de12bb2f75bb9eef3f9c7b3bc",
+      "hash": "b844e9f2542816079220a1ef97d1bb38d4698d37120c19ddc18716f17393f1f8",
       "title": "Custom NMEA commands",
       "firmware_version": [
         "4.5"
@@ -14329,7 +14329,7 @@
     },
     {
       "fullPath": "presets/4.5/other/reset_gps.txt",
-      "hash": "e02daf2076331cda4141148d2cd029fed1c60803b07a4216d0e455e27a4b676a",
+      "hash": "60b742a795543295baeefad82e9e3a03b658a9a351edd903507fe7a6b882e302",
       "title": "Reset GPS to 4.5 default settings",
       "firmware_version": [
         "4.5"
