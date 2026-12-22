@@ -1,0 +1,17 @@
+#$ TITLE: Cedric OSD settings
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: OSD
+#$ AUTHOR: Cedric
+
+set osd_vbat_pos = 2684
+set osd_rssi_pos = 397
+set osd_link_quality_pos = 2644
+set osd_rssi_dbm_pos = 2677
+set osd_craft_name_pos = 2072
+set osd_warnings_pos = 14679
+set osd_avg_cell_voltage_pos = 2652
